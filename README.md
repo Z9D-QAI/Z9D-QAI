@@ -11,6 +11,24 @@ Z9D-QAI ist ein unabhängiges Forschungs- und Entwicklungsprojekt von Zoran Ljub
 
 > Diese README beschreibt den Projektstand des öffentlichen Repository. Bereitgestellte Programme werden als EXE- oder ZIP-Pakete ausgeliefert; die private Programmlogik und Serverkomponenten sind nicht Bestandteil des öffentlichen Repository.
 
+## ✅ Bereits live & aktiv
+
+Z9D-QAI und Matrixworld werden als integrierte Plattform betrieben:
+
+- **Mira** als natürliche Sprach-Wegführerin mit Mikrofon, Sprachausgabe und 17+ bunten Alltags-, Arbeits- und Matrixworld-Szenariokarten;
+- **3-Tage-Free-Phase**, 15 tägliche Gratis-Begleiter-Nachrichten und der faire **10-ETC-/30-Tage-KI-Pass**;
+- eigene KI-Anbindung für Text, Bild, Audio und Video über BYOK und lokale KI-Endpunkte;
+- primärer **Z9D-Matrixworldeigen** Workstation-Cluster mit Z620/Z640/Z840-/GPU-Load-Balancing und Sofort-Failover;
+- 10 autonome KI-Profile mit direkter Z9D-Workstation-Auswahl;
+- Matrixmedia mit Videos, Reels, Livestreams, Text-/Audio-/Videodaten und Server-/Lokalspeicher;
+- Echtzeit-Matrixchat, Warenmarkt, Biete & Suche, ET-CREDITS/ZET, 12 Sprachen und installierbare PWA-App.
+
+## 🧭 Geplante nächste Ausbaustufen
+
+- zusätzliche trainierte **HF-/HQM-/SQM-Modellpakete** als neue Z9D-Workstation-Nodes;
+- weitere externe Bild-, Audio- und Video-Provider;
+- zusätzliche Workstation-/GPU-Erweiterungen und Qualitätsstufen.
+
 ## Projektbereiche
 
 | Bereich | Beschreibung |
@@ -70,13 +88,16 @@ Die veröffentlichten Linien unterscheiden sich in Reifegrad, Funktionsumfang un
 
 ## Matrixworld
 
-Matrixworld ist die Dokumentations- und Plattformmarke für:
+Matrixworld ist die aktive Dokumentations-, Community- und Plattformmarke für:
 
 - mehrsprachige Community-Kommunikation;
-- KI-Begleiter und Benutzerprofile;
+- Mira, 17+ Szenariokarten und autonome KI-Begleiter;
+- Z9D-Matrixworldeigen Workstation-Cluster und eigene KI-Anbindung;
+- 10 autonome KI-Profile;
 - Marktplatz- und Vermittlungsfunktionen;
 - digitale Angebote, Wissens- und Dateninhalte;
 - interne ET-CREDITS- und ZET-Accountfunktionen;
+- 12 Sprachen, Matrixmedia-Livestreams, Echtzeit-Chats und die PWA-App;
 - Projekte und Kooperationen zwischen Menschen, Organisationen und KI-Systemen.
 
 Repository: [Matrixworld](https://github.com/Z9D-QAI/Matrixworld)
